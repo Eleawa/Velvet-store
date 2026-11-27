@@ -1,0 +1,22 @@
+node_modules
+dist
+.vercel
+*.local
+.DS_Store
+*.tsbuildinfo
+
+# Exclude separate client project & assets (keep repo Velvet Crumb only)
+keika/
+Keik-It.pdf
+menu.pdf
+
+# Exclude local agent tooling & Impeccable runtime state
+.agents/
+skills-lock.json
+.impeccable/config.local.json
+.impeccable/live/sessions/
+.impeccable/live/annotations/
+.impeccable/live/manual-edit-evidence/
+.impeccable/live/manual-edit-apply-transaction.json
+.impeccable/live/pending-manual-edits.json
+.impeccable/live/roots.json

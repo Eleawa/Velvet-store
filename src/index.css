@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warm boutique patisserie palette — easy to rebrand in one block */
+  --color-cream: #fbf6f0;
+  --color-cream-deep: #f2e8dc;
+  --color-meringue: #ffffff;
+  --color-sand: #e3d6c8;
+
+  --color-ink: #2a141c;
+  --color-ink-muted: #6b4e57;
+
+  --color-berry: #7d1e3b;
+  --color-berry-dark: #581228;
+  --color-berry-deep: #3b0b1b;
+  --color-berry-soft: #f8e7ed;
+
+  --color-honey: #b4772c;
+  --color-honey-light: #f2cf83;
+  --color-honey-wash: #fcf5e6;
+
+  --color-pistachio: #39623b;
+  --color-pistachio-soft: #ddebd9;
+  --color-pistachio-wash: #eff5ec;
+
+  --color-blush-wash: #faf0f3;
+  --color-cocoa: #5a3426;
+  --color-cocoa-soft: #f3eae5;
+
+  --color-whatsapp: #188c58;
+
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-editorial: "Newsreader", ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-cream);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-berry);
+    outline-offset: 2px;
+  }
+}
+
+.font-tasting {
+  font-family: var(--font-editorial);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
